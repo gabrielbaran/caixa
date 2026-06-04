@@ -5,7 +5,7 @@ public class Main
 	public static void main(String[] args) 
 	Scanner ler = new Scanner(System.in); 
         
-        String cpf = "000.000.000-01";
+        String cpf = "000.000.000-02";
         String cpfuser;
         
         System.out.println(" digite seu CPF: ");
